@@ -1,0 +1,4802 @@
+[
+    {
+        "business_name": "Green Education Agency 1",
+        "category": "Education",
+        "city": "Chennai",
+        "address": "H.No. 27\nSuresh Ganj",
+        "phone": "04982508106",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Restaurant Agency 2",
+        "category": "Restaurant",
+        "city": "Hyderabad",
+        "address": "H.No. 02\nSathe Nagar",
+        "phone": "08704383348",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Finance Solutions 3",
+        "category": "Finance",
+        "city": "Bengaluru",
+        "address": "H.No. 864\nChad Ganj",
+        "phone": "+913517420893",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Fitness Enterprises 4",
+        "category": "Fitness",
+        "city": "Kolkata",
+        "address": "H.No. 204, Balan Street",
+        "phone": "08891090229",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Real Estate Agency 5",
+        "category": "Real Estate",
+        "city": "Kolkata",
+        "address": "H.No. 68, Saraf Street",
+        "phone": "+910348413693",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Restaurant Hub 6",
+        "category": "Restaurant",
+        "city": "Hyderabad",
+        "address": "843\nBaral Zila",
+        "phone": "6663665952",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Real Estate Associates 7",
+        "category": "Real Estate",
+        "city": "Hyderabad",
+        "address": "H.No. 92\nSharma Ganj",
+        "phone": "+919113520529",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Healthcare Enterprises 8",
+        "category": "Healthcare",
+        "city": "Coimbatore",
+        "address": "H.No. 54, Shere Chowk",
+        "phone": "09834512118",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Real Estate Group 9",
+        "category": "Real Estate",
+        "city": "Delhi",
+        "address": "53/014, Mammen Zila",
+        "phone": "+915479682765",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Fitness Group 10",
+        "category": "Fitness",
+        "city": "Mumbai",
+        "address": "H.No. 558\nBuch Zila",
+        "phone": "+918392283897",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Healthcare Studio 11",
+        "category": "Healthcare",
+        "city": "Kolkata",
+        "address": "H.No. 334, Dara Marg",
+        "phone": "0609906845",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart IT Services Center 12",
+        "category": "IT Services",
+        "city": "Delhi",
+        "address": "15, Puri",
+        "phone": "7292592033",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Healthcare Center 13",
+        "category": "Healthcare",
+        "city": "Kochi",
+        "address": "172, Krishna Marg",
+        "phone": "1495135838",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Healthcare Group 14",
+        "category": "Healthcare",
+        "city": "Pune",
+        "address": "01, Narasimhan Marg",
+        "phone": "+910296176813",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite IT Services Point 15",
+        "category": "IT Services",
+        "city": "Jaipur",
+        "address": "24, Dasgupta",
+        "phone": "00572028493",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Real Estate Enterprises 16",
+        "category": "Real Estate",
+        "city": "Chennai",
+        "address": "795\nRandhawa Nagar",
+        "phone": "+913564721766",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Travel Agency 17",
+        "category": "Travel",
+        "city": "Kochi",
+        "address": "798\nBobal Street",
+        "phone": "+910860375032",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Restaurant Group 18",
+        "category": "Restaurant",
+        "city": "Hyderabad",
+        "address": "H.No. 46, Patla Ganj",
+        "phone": "00084340815",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Real Estate Point 19",
+        "category": "Real Estate",
+        "city": "Bengaluru",
+        "address": "44/56, Shah Circle",
+        "phone": "01174898767",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Restaurant Group 20",
+        "category": "Restaurant",
+        "city": "Kolkata",
+        "address": "51, Dhar Circle",
+        "phone": "05026797095",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Real Estate Point 21",
+        "category": "Real Estate",
+        "city": "Kolkata",
+        "address": "H.No. 44, Chana Road",
+        "phone": "+917652605708",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Travel Point 22",
+        "category": "Travel",
+        "city": "Kolkata",
+        "address": "H.No. 16\nShankar Nagar",
+        "phone": "6576282733",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Real Estate Group 23",
+        "category": "Real Estate",
+        "city": "Mumbai",
+        "address": "H.No. 840, Rastogi Marg",
+        "phone": "+915524068644",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Restaurant Hub 24",
+        "category": "Restaurant",
+        "city": "Mumbai",
+        "address": "94\nBen Path",
+        "phone": "05668997603",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Automobile Studio 25",
+        "category": "Automobile",
+        "city": "Chennai",
+        "address": "270, Andra Zila",
+        "phone": "05108699634",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Travel Studio 26",
+        "category": "Travel",
+        "city": "Bengaluru",
+        "address": "H.No. 81, Wali Chowk",
+        "phone": "09543662853",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Healthcare Services 27",
+        "category": "Healthcare",
+        "city": "Pune",
+        "address": "H.No. 38, Sibal Path",
+        "phone": "04032176265",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Retail Group 28",
+        "category": "Retail",
+        "city": "Bengaluru",
+        "address": "63/86\nSengupta Zila",
+        "phone": "0902104323",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Restaurant Enterprises 29",
+        "category": "Restaurant",
+        "city": "Hyderabad",
+        "address": "H.No. 38\nChakrabarti Road",
+        "phone": "+914250846386",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Restaurant Solutions 30",
+        "category": "Restaurant",
+        "city": "Chennai",
+        "address": "H.No. 89, Badal Nagar",
+        "phone": "+910074216321",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban IT Services Center 31",
+        "category": "IT Services",
+        "city": "Delhi",
+        "address": "49/625\nRaval Nagar",
+        "phone": "08777880287",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Fitness Studio 32",
+        "category": "Fitness",
+        "city": "Kochi",
+        "address": "63/62, Karpe Ganj",
+        "phone": "05165810260",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Finance Hub 33",
+        "category": "Finance",
+        "city": "Hyderabad",
+        "address": "32/910, Wadhwa Nagar",
+        "phone": "0981354703",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Real Estate Enterprises 34",
+        "category": "Real Estate",
+        "city": "Bengaluru",
+        "address": "H.No. 799, Ranganathan Ganj",
+        "phone": "+910519122740",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart IT Services Associates 35",
+        "category": "IT Services",
+        "city": "Kochi",
+        "address": "891\nLoyal Marg",
+        "phone": "+915250888613",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Fitness Center 36",
+        "category": "Fitness",
+        "city": "Coimbatore",
+        "address": "H.No. 646\nHalder Marg",
+        "phone": "00026298480",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Finance Solutions 37",
+        "category": "Finance",
+        "city": "Kolkata",
+        "address": "468, Bala Ganj",
+        "phone": "+911789021520",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Automobile Associates 38",
+        "category": "Automobile",
+        "city": "Chennai",
+        "address": "69/74, Suri Marg",
+        "phone": "05594638807",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Real Estate Center 39",
+        "category": "Real Estate",
+        "city": "Delhi",
+        "address": "161, Saran",
+        "phone": "5942485580",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Automobile Studio 40",
+        "category": "Automobile",
+        "city": "Pune",
+        "address": "H.No. 55, Dayal Road",
+        "phone": "+912911067299",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Real Estate Associates 41",
+        "category": "Real Estate",
+        "city": "Jaipur",
+        "address": "67/57, Srinivas Chowk",
+        "phone": "7818261104",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Restaurant Enterprises 42",
+        "category": "Restaurant",
+        "city": "Jaipur",
+        "address": "H.No. 85, Sengupta Marg",
+        "phone": "06875823439",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Finance Associates 43",
+        "category": "Finance",
+        "city": "Kolkata",
+        "address": "H.No. 51, Shenoy Circle",
+        "phone": "7851652692",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Retail Solutions 44",
+        "category": "Retail",
+        "city": "Jaipur",
+        "address": "12/038\nAmble Road",
+        "phone": "2136156748",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime IT Services Services 45",
+        "category": "IT Services",
+        "city": "Chennai",
+        "address": "H.No. 28, Lanka Zila",
+        "phone": "+917772559637",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Real Estate Center 46",
+        "category": "Real Estate",
+        "city": "Kochi",
+        "address": "61/448\nVaidya Path",
+        "phone": "04025281946",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Education Hub 47",
+        "category": "Education",
+        "city": "Jaipur",
+        "address": "H.No. 211, Hari Zila",
+        "phone": "03540870089",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Finance Hub 48",
+        "category": "Finance",
+        "city": "Bengaluru",
+        "address": "81/900\nSampath Ganj",
+        "phone": "+917794842245",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Automobile Agency 49",
+        "category": "Automobile",
+        "city": "Kolkata",
+        "address": "24, Bath Circle",
+        "phone": "+910685412901",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Fitness Services 50",
+        "category": "Fitness",
+        "city": "Pune",
+        "address": "H.No. 900\nLad Path",
+        "phone": "0636960398",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Automobile Point 51",
+        "category": "Automobile",
+        "city": "Delhi",
+        "address": "686, Sem Street",
+        "phone": "+917416947832",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Retail Solutions 52",
+        "category": "Retail",
+        "city": "Chennai",
+        "address": "H.No. 63\nBajwa Path",
+        "phone": "0221916214",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Fitness Studio 53",
+        "category": "Fitness",
+        "city": "Kolkata",
+        "address": "90/840, Pillay",
+        "phone": "06580250330",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Automobile Hub 54",
+        "category": "Automobile",
+        "city": "Coimbatore",
+        "address": "55\nKothari Circle",
+        "phone": "09390824867",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Healthcare Studio 55",
+        "category": "Healthcare",
+        "city": "Pune",
+        "address": "H.No. 867, Borra",
+        "phone": "+910895039771",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Real Estate Studio 56",
+        "category": "Real Estate",
+        "city": "Pune",
+        "address": "74/18, Bansal Marg",
+        "phone": "+919539134684",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Real Estate Solutions 57",
+        "category": "Real Estate",
+        "city": "Mumbai",
+        "address": "16/07\nGulati Nagar",
+        "phone": "01859135911",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic IT Services Hub 58",
+        "category": "IT Services",
+        "city": "Jaipur",
+        "address": "23\nBhalla Circle",
+        "phone": "6885090866",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Education Solutions 59",
+        "category": "Education",
+        "city": "Delhi",
+        "address": "H.No. 634\nKashyap Circle",
+        "phone": "05210834884",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Retail Agency 60",
+        "category": "Retail",
+        "city": "Kochi",
+        "address": "H.No. 91\nGara Road",
+        "phone": "3411153833",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Automobile Point 61",
+        "category": "Automobile",
+        "city": "Jaipur",
+        "address": "H.No. 12\nSharaf Zila",
+        "phone": "+915550692229",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Restaurant Center 62",
+        "category": "Restaurant",
+        "city": "Pune",
+        "address": "582, Wadhwa Marg",
+        "phone": "2709900621",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Real Estate Enterprises 63",
+        "category": "Real Estate",
+        "city": "Delhi",
+        "address": "H.No. 075, Minhas Chowk",
+        "phone": "4118815286",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Retail Point 64",
+        "category": "Retail",
+        "city": "Coimbatore",
+        "address": "301, Khanna Path",
+        "phone": "2889026390",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Automobile Hub 65",
+        "category": "Automobile",
+        "city": "Pune",
+        "address": "50/73, Boase Zila",
+        "phone": "+917990151775",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Fitness Group 66",
+        "category": "Fitness",
+        "city": "Coimbatore",
+        "address": "47/52, Kala Path",
+        "phone": "5257210085",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Fitness Services 67",
+        "category": "Fitness",
+        "city": "Coimbatore",
+        "address": "H.No. 27\nJohal Marg",
+        "phone": "+916972841847",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Retail Point 68",
+        "category": "Retail",
+        "city": "Chennai",
+        "address": "83, Ravel",
+        "phone": "00987174765",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Real Estate Enterprises 69",
+        "category": "Real Estate",
+        "city": "Hyderabad",
+        "address": "76, De",
+        "phone": "8234711743",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Finance Enterprises 70",
+        "category": "Finance",
+        "city": "Mumbai",
+        "address": "H.No. 383\nBala Street",
+        "phone": "04819742054",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Real Estate Group 71",
+        "category": "Real Estate",
+        "city": "Bengaluru",
+        "address": "83/371, Rau Chowk",
+        "phone": "02215218246",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Retail Hub 72",
+        "category": "Retail",
+        "city": "Mumbai",
+        "address": "53, Virk Path",
+        "phone": "+914006941020",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Restaurant Studio 73",
+        "category": "Restaurant",
+        "city": "Mumbai",
+        "address": "71/85\nBhargava Path",
+        "phone": "05481335385",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Real Estate Agency 74",
+        "category": "Real Estate",
+        "city": "Chennai",
+        "address": "H.No. 717\nSundaram",
+        "phone": "06070046637",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Healthcare Studio 75",
+        "category": "Healthcare",
+        "city": "Kochi",
+        "address": "845, Taneja Street",
+        "phone": "07321088899",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Real Estate Hub 76",
+        "category": "Real Estate",
+        "city": "Mumbai",
+        "address": "H.No. 62, Acharya Nagar",
+        "phone": "0646499865",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Healthcare Services 77",
+        "category": "Healthcare",
+        "city": "Jaipur",
+        "address": "H.No. 211, Maharaj Path",
+        "phone": "+914624867078",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Finance Point 78",
+        "category": "Finance",
+        "city": "Chennai",
+        "address": "20/283, Bhatia Circle",
+        "phone": "02573673231",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban IT Services Group 79",
+        "category": "IT Services",
+        "city": "Delhi",
+        "address": "H.No. 94, Sawhney Nagar",
+        "phone": "05667214428",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Automobile Services 80",
+        "category": "Automobile",
+        "city": "Delhi",
+        "address": "20\nBal Nagar",
+        "phone": "+914053968233",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Healthcare Group 81",
+        "category": "Healthcare",
+        "city": "Jaipur",
+        "address": "395, Shere Chowk",
+        "phone": "06914339034",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Retail Associates 82",
+        "category": "Retail",
+        "city": "Delhi",
+        "address": "H.No. 368, Sachar Chowk",
+        "phone": "04606613111",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Restaurant Services 83",
+        "category": "Restaurant",
+        "city": "Chennai",
+        "address": "61/01\nPrakash Street",
+        "phone": "+918127809587",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Finance Point 84",
+        "category": "Finance",
+        "city": "Jaipur",
+        "address": "39/433, Memon Circle",
+        "phone": "3206015224",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Retail Center 85",
+        "category": "Retail",
+        "city": "Delhi",
+        "address": "H.No. 336, Korpal Nagar",
+        "phone": "+917549853485",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Retail Group 86",
+        "category": "Retail",
+        "city": "Kolkata",
+        "address": "H.No. 01\nMander Nagar",
+        "phone": "+918773292782",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright IT Services Enterprises 87",
+        "category": "IT Services",
+        "city": "Bengaluru",
+        "address": "H.No. 313\nChadha Path",
+        "phone": "1269249108",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Travel Point 88",
+        "category": "Travel",
+        "city": "Hyderabad",
+        "address": "H.No. 09\nChaudry Marg",
+        "phone": "+916467085458",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Real Estate Agency 89",
+        "category": "Real Estate",
+        "city": "Hyderabad",
+        "address": "77/20\nThakur Path",
+        "phone": "09938236251",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Automobile Group 90",
+        "category": "Automobile",
+        "city": "Bengaluru",
+        "address": "H.No. 424\nDara Path",
+        "phone": "+911541908505",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Healthcare Services 91",
+        "category": "Healthcare",
+        "city": "Jaipur",
+        "address": "28/92, Saran Zila",
+        "phone": "+914849604869",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Fitness Solutions 92",
+        "category": "Fitness",
+        "city": "Bengaluru",
+        "address": "82/28\nVarughese Nagar",
+        "phone": "09021409162",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Retail Studio 93",
+        "category": "Retail",
+        "city": "Hyderabad",
+        "address": "92/064\nDube Road",
+        "phone": "07734815218",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Real Estate Enterprises 94",
+        "category": "Real Estate",
+        "city": "Chennai",
+        "address": "46/731, Vaidya",
+        "phone": "1107332410",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Automobile Center 95",
+        "category": "Automobile",
+        "city": "Kolkata",
+        "address": "H.No. 407, Thaman Zila",
+        "phone": "4000374818",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Finance Group 96",
+        "category": "Finance",
+        "city": "Jaipur",
+        "address": "07/831, Mukherjee Marg",
+        "phone": "+916791814734",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Retail Hub 97",
+        "category": "Retail",
+        "city": "Chennai",
+        "address": "72/33\nBalakrishnan Nagar",
+        "phone": "2429044172",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Finance Agency 98",
+        "category": "Finance",
+        "city": "Chennai",
+        "address": "H.No. 322\nSen Street",
+        "phone": "+913713506554",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Finance Group 99",
+        "category": "Finance",
+        "city": "Hyderabad",
+        "address": "77/16\nSant Circle",
+        "phone": "06335557545",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Fitness Group 100",
+        "category": "Fitness",
+        "city": "Kolkata",
+        "address": "H.No. 480\nPrashad Circle",
+        "phone": "+912050895451",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Finance Services 101",
+        "category": "Finance",
+        "city": "Hyderabad",
+        "address": "45, Tara Road",
+        "phone": "0331482567",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Real Estate Studio 102",
+        "category": "Real Estate",
+        "city": "Jaipur",
+        "address": "81\nJayaraman",
+        "phone": "+910774627033",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Restaurant Hub 103",
+        "category": "Restaurant",
+        "city": "Kochi",
+        "address": "25\nJayaraman Zila",
+        "phone": "3422240823",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Finance Group 104",
+        "category": "Finance",
+        "city": "Kochi",
+        "address": "H.No. 36\nBanerjee Path",
+        "phone": "02939684837",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Finance Studio 105",
+        "category": "Finance",
+        "city": "Hyderabad",
+        "address": "H.No. 336, Mane Chowk",
+        "phone": "4837336889",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Retail Services 106",
+        "category": "Retail",
+        "city": "Delhi",
+        "address": "996\nShankar Nagar",
+        "phone": "+912842411117",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Retail Group 107",
+        "category": "Retail",
+        "city": "Delhi",
+        "address": "02/34\nDani Nagar",
+        "phone": "6480612969",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Fitness Group 108",
+        "category": "Fitness",
+        "city": "Kochi",
+        "address": "H.No. 98\nRau Chowk",
+        "phone": "2990757272",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Healthcare Center 109",
+        "category": "Healthcare",
+        "city": "Kolkata",
+        "address": "H.No. 238\nMunshi Circle",
+        "phone": "0274062533",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Fitness Group 110",
+        "category": "Fitness",
+        "city": "Chennai",
+        "address": "98, Zachariah Ganj",
+        "phone": "05466134332",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Fitness Point 111",
+        "category": "Fitness",
+        "city": "Kolkata",
+        "address": "33/287, Saraf Ganj",
+        "phone": "5989698274",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Real Estate Studio 112",
+        "category": "Real Estate",
+        "city": "Jaipur",
+        "address": "H.No. 804, Ratta Street",
+        "phone": "06237243702",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Fitness Enterprises 113",
+        "category": "Fitness",
+        "city": "Jaipur",
+        "address": "H.No. 13\nWarrior Chowk",
+        "phone": "04981604343",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Healthcare Agency 114",
+        "category": "Healthcare",
+        "city": "Kolkata",
+        "address": "596, Barman Street",
+        "phone": "+918114641280",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart IT Services Associates 115",
+        "category": "IT Services",
+        "city": "Pune",
+        "address": "H.No. 39\nDube Street",
+        "phone": "9210770803",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Automobile Associates 116",
+        "category": "Automobile",
+        "city": "Jaipur",
+        "address": "20, Jani Path",
+        "phone": "3750032557",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Real Estate Group 117",
+        "category": "Real Estate",
+        "city": "Coimbatore",
+        "address": "39/835, Ghose Ganj",
+        "phone": "07405657389",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green IT Services Center 118",
+        "category": "IT Services",
+        "city": "Jaipur",
+        "address": "H.No. 06\nKibe Nagar",
+        "phone": "8361722069",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Finance Group 119",
+        "category": "Finance",
+        "city": "Kochi",
+        "address": "H.No. 68\nMaster Street",
+        "phone": "1531164353",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Travel Center 120",
+        "category": "Travel",
+        "city": "Delhi",
+        "address": "83/97, Rai Circle",
+        "phone": "+914111457155",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Real Estate Agency 121",
+        "category": "Real Estate",
+        "city": "Kolkata",
+        "address": "64/391\nBandi Marg",
+        "phone": "+918132997708",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Restaurant Enterprises 122",
+        "category": "Restaurant",
+        "city": "Delhi",
+        "address": "44/49, Bhattacharyya Zila",
+        "phone": "+912118508669",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime IT Services Hub 123",
+        "category": "IT Services",
+        "city": "Bengaluru",
+        "address": "567, Handa Nagar",
+        "phone": "08563016838",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Travel Point 124",
+        "category": "Travel",
+        "city": "Kochi",
+        "address": "63/95\nNatt",
+        "phone": "09666000993",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Education Agency 125",
+        "category": "Education",
+        "city": "Kolkata",
+        "address": "24/444, Das Zila",
+        "phone": "0002422828",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Real Estate Enterprises 126",
+        "category": "Real Estate",
+        "city": "Bengaluru",
+        "address": "23/365\nBrahmbhatt Street",
+        "phone": "08158550687",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Travel Enterprises 127",
+        "category": "Travel",
+        "city": "Kochi",
+        "address": "85, Nayar",
+        "phone": "04869246581",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Real Estate Enterprises 128",
+        "category": "Real Estate",
+        "city": "Chennai",
+        "address": "46/017\nSinha Street",
+        "phone": "+919670868695",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Finance Point 129",
+        "category": "Finance",
+        "city": "Bengaluru",
+        "address": "H.No. 72\nMann Road",
+        "phone": "04760787301",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Education Agency 130",
+        "category": "Education",
+        "city": "Delhi",
+        "address": "H.No. 728, Rai Chowk",
+        "phone": "8610795268",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Restaurant Center 131",
+        "category": "Restaurant",
+        "city": "Pune",
+        "address": "H.No. 03\nNagar Nagar",
+        "phone": "+912416247527",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Real Estate Group 132",
+        "category": "Real Estate",
+        "city": "Coimbatore",
+        "address": "H.No. 85\nSami Ganj",
+        "phone": "4786072192",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Travel Enterprises 133",
+        "category": "Travel",
+        "city": "Chennai",
+        "address": "H.No. 98\nGill Path",
+        "phone": "+913603910267",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Restaurant Group 134",
+        "category": "Restaurant",
+        "city": "Hyderabad",
+        "address": "H.No. 393\nShukla Road",
+        "phone": "9058597706",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Travel Solutions 135",
+        "category": "Travel",
+        "city": "Hyderabad",
+        "address": "H.No. 447\nRattan Nagar",
+        "phone": "+914512905741",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Restaurant Enterprises 136",
+        "category": "Restaurant",
+        "city": "Chennai",
+        "address": "26/436, Hegde Street",
+        "phone": "04063219512",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Retail Agency 137",
+        "category": "Retail",
+        "city": "Bengaluru",
+        "address": "72, Bath Ganj",
+        "phone": "09331709031",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Fitness Hub 138",
+        "category": "Fitness",
+        "city": "Coimbatore",
+        "address": "75/73, Tak Zila",
+        "phone": "02782269346",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Automobile Services 139",
+        "category": "Automobile",
+        "city": "Coimbatore",
+        "address": "H.No. 070\nRout Ganj",
+        "phone": "+913680680562",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Restaurant Hub 140",
+        "category": "Restaurant",
+        "city": "Kochi",
+        "address": "258, Dora Circle",
+        "phone": "7644666604",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic IT Services Solutions 141",
+        "category": "IT Services",
+        "city": "Delhi",
+        "address": "30/500\nMutti",
+        "phone": "+917275107204",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Healthcare Solutions 142",
+        "category": "Healthcare",
+        "city": "Pune",
+        "address": "H.No. 63\nSrivastava Circle",
+        "phone": "+912008429690",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Education Studio 143",
+        "category": "Education",
+        "city": "Bengaluru",
+        "address": "150\nChaudhry Road",
+        "phone": "7492705936",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Restaurant Associates 144",
+        "category": "Restaurant",
+        "city": "Bengaluru",
+        "address": "92/402\nBabu Chowk",
+        "phone": "9244265196",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Education Studio 145",
+        "category": "Education",
+        "city": "Kolkata",
+        "address": "H.No. 63, Karpe Street",
+        "phone": "5128785047",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Travel Agency 146",
+        "category": "Travel",
+        "city": "Delhi",
+        "address": "29, Banerjee Nagar",
+        "phone": "3912291889",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Automobile Point 147",
+        "category": "Automobile",
+        "city": "Jaipur",
+        "address": "H.No. 162\nNazareth Path",
+        "phone": "+919210309112",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic IT Services Hub 148",
+        "category": "IT Services",
+        "city": "Pune",
+        "address": "79/982\nBhardwaj Path",
+        "phone": "6304243988",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Healthcare Center 149",
+        "category": "Healthcare",
+        "city": "Coimbatore",
+        "address": "44/17\nHora Ganj",
+        "phone": "+918107811934",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Fitness Hub 150",
+        "category": "Fitness",
+        "city": "Chennai",
+        "address": "40, Maharaj Circle",
+        "phone": "09549771940",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Travel Studio 151",
+        "category": "Travel",
+        "city": "Delhi",
+        "address": "H.No. 736\nPathak Zila",
+        "phone": "07507752529",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Restaurant Solutions 152",
+        "category": "Restaurant",
+        "city": "Chennai",
+        "address": "363\nBanerjee Road",
+        "phone": "06735042717",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Education Services 153",
+        "category": "Education",
+        "city": "Pune",
+        "address": "73, Devi Road",
+        "phone": "8424125664",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Real Estate Associates 154",
+        "category": "Real Estate",
+        "city": "Hyderabad",
+        "address": "28, Patel Street",
+        "phone": "4148753825",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Finance Enterprises 155",
+        "category": "Finance",
+        "city": "Pune",
+        "address": "H.No. 774, Vig Nagar",
+        "phone": "1846822443",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Healthcare Center 156",
+        "category": "Healthcare",
+        "city": "Mumbai",
+        "address": "64/609, Vasa Path",
+        "phone": "2182691448",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Fitness Studio 157",
+        "category": "Fitness",
+        "city": "Chennai",
+        "address": "61\nDhaliwal Street",
+        "phone": "+911739731973",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Finance Associates 158",
+        "category": "Finance",
+        "city": "Kolkata",
+        "address": "320\nDua Chowk",
+        "phone": "06987731321",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime IT Services Center 159",
+        "category": "IT Services",
+        "city": "Jaipur",
+        "address": "H.No. 09\nBarad Ganj",
+        "phone": "+913803745438",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Healthcare Services 160",
+        "category": "Healthcare",
+        "city": "Delhi",
+        "address": "H.No. 500, Aggarwal Nagar",
+        "phone": "+914238450345",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Automobile Associates 161",
+        "category": "Automobile",
+        "city": "Chennai",
+        "address": "H.No. 752, Choudhary Circle",
+        "phone": "00670834101",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Retail Studio 162",
+        "category": "Retail",
+        "city": "Delhi",
+        "address": "H.No. 15, Kaul Zila",
+        "phone": "1447323809",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Finance Hub 163",
+        "category": "Finance",
+        "city": "Jaipur",
+        "address": "59/05\nChowdhury Nagar",
+        "phone": "+916964605466",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Automobile Center 164",
+        "category": "Automobile",
+        "city": "Kochi",
+        "address": "61\nParikh Marg",
+        "phone": "2047130029",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Automobile Solutions 165",
+        "category": "Automobile",
+        "city": "Bengaluru",
+        "address": "H.No. 603\nSahni Nagar",
+        "phone": "0033480337",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart IT Services Group 166",
+        "category": "IT Services",
+        "city": "Delhi",
+        "address": "911\nParmer Circle",
+        "phone": "9079891012",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Finance Agency 167",
+        "category": "Finance",
+        "city": "Bengaluru",
+        "address": "25/780\nAhluwalia Marg",
+        "phone": "1531336916",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Travel Point 168",
+        "category": "Travel",
+        "city": "Kochi",
+        "address": "157, Sharaf Circle",
+        "phone": "02392653740",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Finance Agency 169",
+        "category": "Finance",
+        "city": "Coimbatore",
+        "address": "492\nBasu Ganj",
+        "phone": "8739306202",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Travel Group 170",
+        "category": "Travel",
+        "city": "Hyderabad",
+        "address": "06\nJaggi Street",
+        "phone": "04036696640",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Education Studio 171",
+        "category": "Education",
+        "city": "Hyderabad",
+        "address": "H.No. 661\nTailor",
+        "phone": "+918280962775",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Real Estate Group 172",
+        "category": "Real Estate",
+        "city": "Kolkata",
+        "address": "67/999, Shere Marg",
+        "phone": "6694842234",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Healthcare Studio 173",
+        "category": "Healthcare",
+        "city": "Bengaluru",
+        "address": "66/685\nNaik Ganj",
+        "phone": "9237412144",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Retail Services 174",
+        "category": "Retail",
+        "city": "Kochi",
+        "address": "912\nSha Circle",
+        "phone": "00492683639",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Education Solutions 175",
+        "category": "Education",
+        "city": "Kochi",
+        "address": "157\nWadhwa",
+        "phone": "07168242605",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Finance Group 176",
+        "category": "Finance",
+        "city": "Kochi",
+        "address": "H.No. 79\nRavel",
+        "phone": "02822046117",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Automobile Enterprises 177",
+        "category": "Automobile",
+        "city": "Bengaluru",
+        "address": "99/488\nIyengar Road",
+        "phone": "+913524219274",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime IT Services Group 178",
+        "category": "IT Services",
+        "city": "Coimbatore",
+        "address": "495\nBadami Path",
+        "phone": "4151534247",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Travel Point 179",
+        "category": "Travel",
+        "city": "Jaipur",
+        "address": "H.No. 97, Sharaf",
+        "phone": "09395254027",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Retail Associates 180",
+        "category": "Retail",
+        "city": "Bengaluru",
+        "address": "25/47\nMohanty Path",
+        "phone": "+916906781305",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Finance Group 181",
+        "category": "Finance",
+        "city": "Jaipur",
+        "address": "10/174\nChacko Circle",
+        "phone": "+914464093942",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Fitness Agency 182",
+        "category": "Fitness",
+        "city": "Kochi",
+        "address": "H.No. 786\nBir Zila",
+        "phone": "+913522412119",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Real Estate Agency 183",
+        "category": "Real Estate",
+        "city": "Kolkata",
+        "address": "71\nNadig Marg",
+        "phone": "00402425385",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Automobile Hub 184",
+        "category": "Automobile",
+        "city": "Chennai",
+        "address": "H.No. 20, Amble Circle",
+        "phone": "+910974090469",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Healthcare Associates 185",
+        "category": "Healthcare",
+        "city": "Mumbai",
+        "address": "15/70, Karpe Chowk",
+        "phone": "00377370597",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright IT Services Point 186",
+        "category": "IT Services",
+        "city": "Chennai",
+        "address": "H.No. 451\nChand Circle",
+        "phone": "3142197599",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Real Estate Group 187",
+        "category": "Real Estate",
+        "city": "Delhi",
+        "address": "62/43, Shere Nagar",
+        "phone": "00833864336",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Real Estate Agency 188",
+        "category": "Real Estate",
+        "city": "Bengaluru",
+        "address": "879, Sandhu Path",
+        "phone": "+918718888426",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Fitness Agency 189",
+        "category": "Fitness",
+        "city": "Jaipur",
+        "address": "46/87, Sule Zila",
+        "phone": "03281298791",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite IT Services Solutions 190",
+        "category": "IT Services",
+        "city": "Bengaluru",
+        "address": "35/24\nTara Nagar",
+        "phone": "9035025450",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Education Agency 191",
+        "category": "Education",
+        "city": "Jaipur",
+        "address": "H.No. 581, Kashyap Marg",
+        "phone": "07541488829",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Real Estate Agency 192",
+        "category": "Real Estate",
+        "city": "Kolkata",
+        "address": "500, Subramanian Ganj",
+        "phone": "+914549803701",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Restaurant Associates 193",
+        "category": "Restaurant",
+        "city": "Bengaluru",
+        "address": "44, Iyer Nagar",
+        "phone": "3815794280",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime IT Services Center 194",
+        "category": "IT Services",
+        "city": "Chennai",
+        "address": "34/61\nReddy Zila",
+        "phone": "07805896023",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Education Solutions 195",
+        "category": "Education",
+        "city": "Delhi",
+        "address": "H.No. 766, Sandhu Circle",
+        "phone": "06843170356",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Fitness Point 196",
+        "category": "Fitness",
+        "city": "Chennai",
+        "address": "H.No. 890\nBarad Road",
+        "phone": "+915109302566",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Automobile Studio 197",
+        "category": "Automobile",
+        "city": "Hyderabad",
+        "address": "868\nBhatt Ganj",
+        "phone": "+917146524730",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Automobile Group 198",
+        "category": "Automobile",
+        "city": "Hyderabad",
+        "address": "H.No. 588\nGole Chowk",
+        "phone": "+912766739856",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Travel Solutions 199",
+        "category": "Travel",
+        "city": "Kochi",
+        "address": "55/53, Banik Chowk",
+        "phone": "+910744836756",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Education Hub 200",
+        "category": "Education",
+        "city": "Hyderabad",
+        "address": "001\nBatra Circle",
+        "phone": "0780855757",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Finance Agency 201",
+        "category": "Finance",
+        "city": "Bengaluru",
+        "address": "H.No. 02\nGandhi Chowk",
+        "phone": "3290745935",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Travel Point 202",
+        "category": "Travel",
+        "city": "Mumbai",
+        "address": "244, Garg",
+        "phone": "03402434829",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Education Point 203",
+        "category": "Education",
+        "city": "Kochi",
+        "address": "H.No. 144\nDutt Nagar",
+        "phone": "08834415597",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Real Estate Agency 204",
+        "category": "Real Estate",
+        "city": "Chennai",
+        "address": "63/31, Prabhu Road",
+        "phone": "0972807196",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Restaurant Associates 205",
+        "category": "Restaurant",
+        "city": "Kolkata",
+        "address": "H.No. 18, Choudhry Zila",
+        "phone": "+912252041778",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Fitness Group 206",
+        "category": "Fitness",
+        "city": "Delhi",
+        "address": "H.No. 52\nBuch",
+        "phone": "+915775793446",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Automobile Center 207",
+        "category": "Automobile",
+        "city": "Kolkata",
+        "address": "H.No. 123\nComar Path",
+        "phone": "2845754686",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Fitness Solutions 208",
+        "category": "Fitness",
+        "city": "Bengaluru",
+        "address": "H.No. 46\nMane Circle",
+        "phone": "+919640720576",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Restaurant Solutions 209",
+        "category": "Restaurant",
+        "city": "Pune",
+        "address": "44/26, Mohanty Marg",
+        "phone": "+918399465557",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Restaurant Studio 210",
+        "category": "Restaurant",
+        "city": "Kochi",
+        "address": "H.No. 814, Sarna Marg",
+        "phone": "2907098851",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Retail Enterprises 211",
+        "category": "Retail",
+        "city": "Delhi",
+        "address": "18/01\nPandit Chowk",
+        "phone": "+919026335434",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Education Point 212",
+        "category": "Education",
+        "city": "Mumbai",
+        "address": "46/213\nAtwal",
+        "phone": "04696259444",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Real Estate Center 213",
+        "category": "Real Estate",
+        "city": "Hyderabad",
+        "address": "327, Naidu Chowk",
+        "phone": "03428056697",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Healthcare Services 214",
+        "category": "Healthcare",
+        "city": "Chennai",
+        "address": "H.No. 15\nBaria Road",
+        "phone": "02150973716",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Education Center 215",
+        "category": "Education",
+        "city": "Kolkata",
+        "address": "07\nReddy Ganj",
+        "phone": "00743513167",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Healthcare Point 216",
+        "category": "Healthcare",
+        "city": "Pune",
+        "address": "H.No. 016, Gandhi Street",
+        "phone": "5144748317",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Restaurant Associates 217",
+        "category": "Restaurant",
+        "city": "Bengaluru",
+        "address": "H.No. 31\nLad Nagar",
+        "phone": "8729333286",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Healthcare Enterprises 218",
+        "category": "Healthcare",
+        "city": "Kolkata",
+        "address": "45/99, Bhagat Path",
+        "phone": "01333934365",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Retail Center 219",
+        "category": "Retail",
+        "city": "Hyderabad",
+        "address": "416\nMittal Marg",
+        "phone": "00894197812",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Healthcare Hub 220",
+        "category": "Healthcare",
+        "city": "Jaipur",
+        "address": "H.No. 746\nSagar Street",
+        "phone": "8797664865",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Education Point 221",
+        "category": "Education",
+        "city": "Jaipur",
+        "address": "H.No. 984, Hayer Ganj",
+        "phone": "05263021640",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Finance Agency 222",
+        "category": "Finance",
+        "city": "Mumbai",
+        "address": "H.No. 85\nIssac Marg",
+        "phone": "+919420352123",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Education Center 223",
+        "category": "Education",
+        "city": "Mumbai",
+        "address": "25/304, Mitter Street",
+        "phone": "6383283029",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Retail Hub 224",
+        "category": "Retail",
+        "city": "Jaipur",
+        "address": "11, Natarajan",
+        "phone": "+910962399573",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Education Studio 225",
+        "category": "Education",
+        "city": "Kolkata",
+        "address": "699\nTara Circle",
+        "phone": "3170818466",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Fitness Center 226",
+        "category": "Fitness",
+        "city": "Hyderabad",
+        "address": "57\nGole Street",
+        "phone": "+916061696938",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Healthcare Enterprises 227",
+        "category": "Healthcare",
+        "city": "Chennai",
+        "address": "887, Menon",
+        "phone": "3890351703",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Finance Point 228",
+        "category": "Finance",
+        "city": "Chennai",
+        "address": "73\nSur Zila",
+        "phone": "7385984154",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Restaurant Solutions 229",
+        "category": "Restaurant",
+        "city": "Hyderabad",
+        "address": "H.No. 709\nChanda Road",
+        "phone": "+913853435884",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Finance Enterprises 230",
+        "category": "Finance",
+        "city": "Mumbai",
+        "address": "933, Gala Marg",
+        "phone": "+914864613662",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Automobile Solutions 231",
+        "category": "Automobile",
+        "city": "Bengaluru",
+        "address": "13/875\nDatta Street",
+        "phone": "04726586430",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Education Studio 232",
+        "category": "Education",
+        "city": "Mumbai",
+        "address": "37/167\nBhalla",
+        "phone": "07477585172",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Education Agency 233",
+        "category": "Education",
+        "city": "Delhi",
+        "address": "50/542, Mishra Marg",
+        "phone": "05425754219",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Finance Services 234",
+        "category": "Finance",
+        "city": "Pune",
+        "address": "675, Devi Marg",
+        "phone": "07242803471",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Retail Agency 235",
+        "category": "Retail",
+        "city": "Hyderabad",
+        "address": "94, Chahal Nagar",
+        "phone": "3210117346",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Real Estate Associates 236",
+        "category": "Real Estate",
+        "city": "Coimbatore",
+        "address": "42/661, Sandal Zila",
+        "phone": "+916452622399",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright IT Services Services 237",
+        "category": "IT Services",
+        "city": "Bengaluru",
+        "address": "H.No. 55, Korpal Chowk",
+        "phone": "+913419336393",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Automobile Solutions 238",
+        "category": "Automobile",
+        "city": "Chennai",
+        "address": "50/29, Ratti Road",
+        "phone": "+912045308786",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Automobile Services 239",
+        "category": "Automobile",
+        "city": "Hyderabad",
+        "address": "H.No. 71, Biswas Marg",
+        "phone": "00830578385",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Fitness Studio 240",
+        "category": "Fitness",
+        "city": "Chennai",
+        "address": "536, Mahajan Nagar",
+        "phone": "04179671214",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Travel Enterprises 241",
+        "category": "Travel",
+        "city": "Hyderabad",
+        "address": "H.No. 65\nDar Zila",
+        "phone": "+913054727581",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Retail Associates 242",
+        "category": "Retail",
+        "city": "Kochi",
+        "address": "H.No. 88\nKeer",
+        "phone": "04861615335",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global IT Services Studio 243",
+        "category": "IT Services",
+        "city": "Bengaluru",
+        "address": "99/63, Hora Nagar",
+        "phone": "7685065574",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Healthcare Solutions 244",
+        "category": "Healthcare",
+        "city": "Hyderabad",
+        "address": "18/390\nBumb Chowk",
+        "phone": "7771774007",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Finance Services 245",
+        "category": "Finance",
+        "city": "Pune",
+        "address": "H.No. 247, Goda",
+        "phone": "+916370513311",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Restaurant Associates 246",
+        "category": "Restaurant",
+        "city": "Kochi",
+        "address": "H.No. 034\nVarkey Street",
+        "phone": "+916090562314",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Automobile Hub 247",
+        "category": "Automobile",
+        "city": "Kolkata",
+        "address": "00\nShankar Ganj",
+        "phone": "07555335487",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Real Estate Agency 248",
+        "category": "Real Estate",
+        "city": "Pune",
+        "address": "23/743, Bala",
+        "phone": "+911458537949",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Education Associates 249",
+        "category": "Education",
+        "city": "Coimbatore",
+        "address": "H.No. 138\nTak Road",
+        "phone": "0496464127",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Healthcare Hub 250",
+        "category": "Healthcare",
+        "city": "Pune",
+        "address": "155, Bobal Ganj",
+        "phone": "06688740152",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Education Agency 251",
+        "category": "Education",
+        "city": "Bengaluru",
+        "address": "H.No. 307, Deol Path",
+        "phone": "8604339711",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Automobile Center 252",
+        "category": "Automobile",
+        "city": "Kolkata",
+        "address": "895, Walia Marg",
+        "phone": "2897137097",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Fitness Studio 253",
+        "category": "Fitness",
+        "city": "Coimbatore",
+        "address": "855, Merchant Path",
+        "phone": "3919370113",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Retail Hub 254",
+        "category": "Retail",
+        "city": "Mumbai",
+        "address": "43/90, Sharma Ganj",
+        "phone": "+910106927275",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Healthcare Agency 255",
+        "category": "Healthcare",
+        "city": "Jaipur",
+        "address": "H.No. 90, Jaggi Nagar",
+        "phone": "5415607352",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Restaurant Enterprises 256",
+        "category": "Restaurant",
+        "city": "Mumbai",
+        "address": "75/07, Anand Ganj",
+        "phone": "02421132337",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Education Group 257",
+        "category": "Education",
+        "city": "Mumbai",
+        "address": "111\nKata Chowk",
+        "phone": "+910883262236",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal IT Services Studio 258",
+        "category": "IT Services",
+        "city": "Pune",
+        "address": "32/12\nDewan Ganj",
+        "phone": "+919565455979",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Retail Agency 259",
+        "category": "Retail",
+        "city": "Hyderabad",
+        "address": "952\nDave Path",
+        "phone": "05507526805",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Healthcare Solutions 260",
+        "category": "Healthcare",
+        "city": "Mumbai",
+        "address": "341\nRanganathan Circle",
+        "phone": "03687713282",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Education Hub 261",
+        "category": "Education",
+        "city": "Coimbatore",
+        "address": "97, Bansal Marg",
+        "phone": "00799314224",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Real Estate Enterprises 262",
+        "category": "Real Estate",
+        "city": "Kolkata",
+        "address": "45\nSaraf Nagar",
+        "phone": "6943730309",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Healthcare Point 263",
+        "category": "Healthcare",
+        "city": "Chennai",
+        "address": "H.No. 36, Gara Nagar",
+        "phone": "+914590054923",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Fitness Enterprises 264",
+        "category": "Fitness",
+        "city": "Kolkata",
+        "address": "55/00\nBala Road",
+        "phone": "04047081766",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Travel Group 265",
+        "category": "Travel",
+        "city": "Pune",
+        "address": "H.No. 746\nMall Ganj",
+        "phone": "7198136050",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban IT Services Studio 266",
+        "category": "IT Services",
+        "city": "Bengaluru",
+        "address": "54, Borra Circle",
+        "phone": "06790531925",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Restaurant Hub 267",
+        "category": "Restaurant",
+        "city": "Hyderabad",
+        "address": "75/651\nD’Alia Street",
+        "phone": "+912263732483",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Restaurant Center 268",
+        "category": "Restaurant",
+        "city": "Hyderabad",
+        "address": "311, Dash Zila",
+        "phone": "8819321365",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Real Estate Center 269",
+        "category": "Real Estate",
+        "city": "Pune",
+        "address": "857\nMaharaj Nagar",
+        "phone": "+916470313375",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Fitness Agency 270",
+        "category": "Fitness",
+        "city": "Coimbatore",
+        "address": "366, Tella Circle",
+        "phone": "+910062751278",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Restaurant Studio 271",
+        "category": "Restaurant",
+        "city": "Kolkata",
+        "address": "09/63, Sarraf Chowk",
+        "phone": "05658529695",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Fitness Hub 272",
+        "category": "Fitness",
+        "city": "Delhi",
+        "address": "H.No. 54, Sankaran Circle",
+        "phone": "01541432116",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Education Point 273",
+        "category": "Education",
+        "city": "Jaipur",
+        "address": "92/723\nChar Path",
+        "phone": "3869392937",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Fitness Associates 274",
+        "category": "Fitness",
+        "city": "Mumbai",
+        "address": "H.No. 83, Pall",
+        "phone": "+912139118884",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Finance Point 275",
+        "category": "Finance",
+        "city": "Chennai",
+        "address": "32/14, Hans Chowk",
+        "phone": "+918388087221",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Healthcare Center 276",
+        "category": "Healthcare",
+        "city": "Bengaluru",
+        "address": "530\nTata Street",
+        "phone": "+916708452827",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Finance Group 277",
+        "category": "Finance",
+        "city": "Kochi",
+        "address": "H.No. 903\nRamakrishnan Circle",
+        "phone": "2461585981",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Finance Hub 278",
+        "category": "Finance",
+        "city": "Chennai",
+        "address": "983\nSami Circle",
+        "phone": "4491850381",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban IT Services Agency 279",
+        "category": "IT Services",
+        "city": "Coimbatore",
+        "address": "08/66, Kumar Street",
+        "phone": "06716473949",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Fitness Services 280",
+        "category": "Fitness",
+        "city": "Pune",
+        "address": "01/94, Dass Street",
+        "phone": "0300421522",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Education Solutions 281",
+        "category": "Education",
+        "city": "Chennai",
+        "address": "84, Viswanathan Road",
+        "phone": "09148699408",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Finance Associates 282",
+        "category": "Finance",
+        "city": "Chennai",
+        "address": "05/652\nSrinivas Street",
+        "phone": "+913532448264",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Real Estate Associates 283",
+        "category": "Real Estate",
+        "city": "Hyderabad",
+        "address": "51\nPrasad Road",
+        "phone": "07146138107",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Fitness Services 284",
+        "category": "Fitness",
+        "city": "Kolkata",
+        "address": "39/32\nRaja Ganj",
+        "phone": "+915602682374",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Automobile Center 285",
+        "category": "Automobile",
+        "city": "Coimbatore",
+        "address": "16/26, Puri Street",
+        "phone": "+915646819939",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Healthcare Agency 286",
+        "category": "Healthcare",
+        "city": "Kochi",
+        "address": "H.No. 45, Madan Ganj",
+        "phone": "+919610693138",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic IT Services Hub 287",
+        "category": "IT Services",
+        "city": "Bengaluru",
+        "address": "H.No. 05\nChacko Chowk",
+        "phone": "9249724692",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Automobile Group 288",
+        "category": "Automobile",
+        "city": "Bengaluru",
+        "address": "H.No. 005, Saxena Marg",
+        "phone": "+919002514238",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Retail Solutions 289",
+        "category": "Retail",
+        "city": "Bengaluru",
+        "address": "71\nManne Zila",
+        "phone": "8591023803",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Real Estate Services 290",
+        "category": "Real Estate",
+        "city": "Delhi",
+        "address": "60/90, Chawla Street",
+        "phone": "8629047184",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Finance Point 291",
+        "category": "Finance",
+        "city": "Mumbai",
+        "address": "672, Kothari Marg",
+        "phone": "1181689125",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Education Point 292",
+        "category": "Education",
+        "city": "Kochi",
+        "address": "03\nJayaraman Marg",
+        "phone": "00672551059",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Fitness Point 293",
+        "category": "Fitness",
+        "city": "Bengaluru",
+        "address": "672\nBali Road",
+        "phone": "06346915801",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Restaurant Associates 294",
+        "category": "Restaurant",
+        "city": "Pune",
+        "address": "96, Pradhan Circle",
+        "phone": "+911120240043",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Healthcare Services 295",
+        "category": "Healthcare",
+        "city": "Kolkata",
+        "address": "390, Mutti Circle",
+        "phone": "04867554350",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Healthcare Enterprises 296",
+        "category": "Healthcare",
+        "city": "Pune",
+        "address": "H.No. 094, Tailor Path",
+        "phone": "5705473566",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Finance Associates 297",
+        "category": "Finance",
+        "city": "Coimbatore",
+        "address": "68/02, Chowdhury Road",
+        "phone": "+912357911580",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Finance Studio 298",
+        "category": "Finance",
+        "city": "Hyderabad",
+        "address": "H.No. 66\nKothari Nagar",
+        "phone": "02017086720",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Fitness Group 299",
+        "category": "Fitness",
+        "city": "Coimbatore",
+        "address": "H.No. 464, Puri Marg",
+        "phone": "07019278458",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Fitness Enterprises 300",
+        "category": "Fitness",
+        "city": "Chennai",
+        "address": "H.No. 344, Karan Zila",
+        "phone": "6533890701",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Automobile Services 301",
+        "category": "Automobile",
+        "city": "Delhi",
+        "address": "H.No. 629\nKhatri Ganj",
+        "phone": "03278713957",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Education Hub 302",
+        "category": "Education",
+        "city": "Kolkata",
+        "address": "63/46, Saran Marg",
+        "phone": "05828635783",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Retail Point 303",
+        "category": "Retail",
+        "city": "Chennai",
+        "address": "35, Talwar Nagar",
+        "phone": "0704681103",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Retail Solutions 304",
+        "category": "Retail",
+        "city": "Mumbai",
+        "address": "84\nSibal Circle",
+        "phone": "5047961262",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Travel Services 305",
+        "category": "Travel",
+        "city": "Jaipur",
+        "address": "74/915, Edwin Nagar",
+        "phone": "03711801274",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Retail Services 306",
+        "category": "Retail",
+        "city": "Mumbai",
+        "address": "H.No. 82, Parikh Nagar",
+        "phone": "+919832596906",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Fitness Studio 307",
+        "category": "Fitness",
+        "city": "Jaipur",
+        "address": "69/35, Ganesan Nagar",
+        "phone": "+914490141371",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Restaurant Solutions 308",
+        "category": "Restaurant",
+        "city": "Hyderabad",
+        "address": "H.No. 724\nBorah Marg",
+        "phone": "9543325214",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Fitness Group 309",
+        "category": "Fitness",
+        "city": "Mumbai",
+        "address": "88/85, Manda Chowk",
+        "phone": "00518151409",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Travel Center 310",
+        "category": "Travel",
+        "city": "Pune",
+        "address": "270\nMaster Street",
+        "phone": "+914507984025",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Automobile Agency 311",
+        "category": "Automobile",
+        "city": "Hyderabad",
+        "address": "79\nSampath Circle",
+        "phone": "+912136801028",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite IT Services Associates 312",
+        "category": "IT Services",
+        "city": "Hyderabad",
+        "address": "06/473\nMalhotra Circle",
+        "phone": "5440018991",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Finance Center 313",
+        "category": "Finance",
+        "city": "Hyderabad",
+        "address": "54, Mane Ganj",
+        "phone": "7474228180",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Real Estate Enterprises 314",
+        "category": "Real Estate",
+        "city": "Kochi",
+        "address": "H.No. 76\nJha Chowk",
+        "phone": "2350932151",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Fitness Group 315",
+        "category": "Fitness",
+        "city": "Chennai",
+        "address": "H.No. 60\nKarnik",
+        "phone": "2679253396",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Healthcare Center 316",
+        "category": "Healthcare",
+        "city": "Coimbatore",
+        "address": "25/592\nBal Nagar",
+        "phone": "8369417901",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Healthcare Agency 317",
+        "category": "Healthcare",
+        "city": "Jaipur",
+        "address": "83\nKhanna Road",
+        "phone": "+912512128077",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Finance Services 318",
+        "category": "Finance",
+        "city": "Bengaluru",
+        "address": "H.No. 56\nKonda Marg",
+        "phone": "6351593508",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Education Point 319",
+        "category": "Education",
+        "city": "Mumbai",
+        "address": "H.No. 79\nPandit Nagar",
+        "phone": "2922136391",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Real Estate Associates 320",
+        "category": "Real Estate",
+        "city": "Chennai",
+        "address": "256\nNayak Circle",
+        "phone": "+912732708678",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Restaurant Agency 321",
+        "category": "Restaurant",
+        "city": "Kolkata",
+        "address": "02/225, Pau Street",
+        "phone": "07636295048",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite IT Services Agency 322",
+        "category": "IT Services",
+        "city": "Kolkata",
+        "address": "71, Bhasin Path",
+        "phone": "3061547590",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Travel Agency 323",
+        "category": "Travel",
+        "city": "Jaipur",
+        "address": "H.No. 880, Prabhu Chowk",
+        "phone": "+914389711997",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Real Estate Studio 324",
+        "category": "Real Estate",
+        "city": "Bengaluru",
+        "address": "476, Kamdar Road",
+        "phone": "+919932641147",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Real Estate Associates 325",
+        "category": "Real Estate",
+        "city": "Hyderabad",
+        "address": "75\nChar Path",
+        "phone": "+913875087800",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Automobile Enterprises 326",
+        "category": "Automobile",
+        "city": "Jaipur",
+        "address": "H.No. 984\nSridhar Chowk",
+        "phone": "+919666105009",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Healthcare Solutions 327",
+        "category": "Healthcare",
+        "city": "Hyderabad",
+        "address": "H.No. 88, Hayre Marg",
+        "phone": "3438332649",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Automobile Agency 328",
+        "category": "Automobile",
+        "city": "Delhi",
+        "address": "07/067, Panchal Marg",
+        "phone": "05131477306",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green IT Services Enterprises 329",
+        "category": "IT Services",
+        "city": "Chennai",
+        "address": "54/44\nKant Circle",
+        "phone": "7227041114",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Real Estate Center 330",
+        "category": "Real Estate",
+        "city": "Pune",
+        "address": "H.No. 067, Batta Nagar",
+        "phone": "+918165761858",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Healthcare Hub 331",
+        "category": "Healthcare",
+        "city": "Chennai",
+        "address": "H.No. 204\nUpadhyay Chowk",
+        "phone": "05469096790",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Healthcare Solutions 332",
+        "category": "Healthcare",
+        "city": "Hyderabad",
+        "address": "699\nNarasimhan Nagar",
+        "phone": "08597574581",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Retail Enterprises 333",
+        "category": "Retail",
+        "city": "Mumbai",
+        "address": "01/27\nMalhotra Path",
+        "phone": "+918089235662",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Healthcare Studio 334",
+        "category": "Healthcare",
+        "city": "Coimbatore",
+        "address": "63\nDhawan",
+        "phone": "07106344370",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Travel Associates 335",
+        "category": "Travel",
+        "city": "Pune",
+        "address": "83/85, Saha Marg",
+        "phone": "3584595041",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Finance Center 336",
+        "category": "Finance",
+        "city": "Mumbai",
+        "address": "195\nPatla Chowk",
+        "phone": "8533210415",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Real Estate Point 337",
+        "category": "Real Estate",
+        "city": "Kolkata",
+        "address": "70/23, Chand Circle",
+        "phone": "08303007296",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Education Enterprises 338",
+        "category": "Education",
+        "city": "Kolkata",
+        "address": "H.No. 690, Singhal Marg",
+        "phone": "+915180770935",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Real Estate Point 339",
+        "category": "Real Estate",
+        "city": "Jaipur",
+        "address": "H.No. 50, Narayanan Path",
+        "phone": "9867184077",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Restaurant Center 340",
+        "category": "Restaurant",
+        "city": "Chennai",
+        "address": "H.No. 192\nMishra",
+        "phone": "+914282822879",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Finance Agency 341",
+        "category": "Finance",
+        "city": "Chennai",
+        "address": "96/406\nIssac",
+        "phone": "+918014318320",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Finance Enterprises 342",
+        "category": "Finance",
+        "city": "Delhi",
+        "address": "H.No. 55, Mannan",
+        "phone": "3940993869",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Restaurant Services 343",
+        "category": "Restaurant",
+        "city": "Pune",
+        "address": "90/633, Dhillon Chowk",
+        "phone": "08369299319",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Real Estate Enterprises 344",
+        "category": "Real Estate",
+        "city": "Bengaluru",
+        "address": "H.No. 56\nYadav Nagar",
+        "phone": "+918038071056",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Fitness Solutions 345",
+        "category": "Fitness",
+        "city": "Jaipur",
+        "address": "077, Chacko Zila",
+        "phone": "+915240370610",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Retail Agency 346",
+        "category": "Retail",
+        "city": "Kochi",
+        "address": "80\nDhawan Ganj",
+        "phone": "+918441997186",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Fitness Agency 347",
+        "category": "Fitness",
+        "city": "Hyderabad",
+        "address": "68\nLalla Zila",
+        "phone": "6708383522",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Real Estate Hub 348",
+        "category": "Real Estate",
+        "city": "Kochi",
+        "address": "43/799\nMaharaj Marg",
+        "phone": "+914551282318",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Fitness Center 349",
+        "category": "Fitness",
+        "city": "Kochi",
+        "address": "H.No. 59, Kulkarni Street",
+        "phone": "+911320762822",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Healthcare Studio 350",
+        "category": "Healthcare",
+        "city": "Pune",
+        "address": "72, Majumdar Ganj",
+        "phone": "07700286376",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Restaurant Agency 351",
+        "category": "Restaurant",
+        "city": "Pune",
+        "address": "070\nGera Marg",
+        "phone": "0064663170",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Finance Center 352",
+        "category": "Finance",
+        "city": "Mumbai",
+        "address": "76/167, Rastogi Marg",
+        "phone": "+913422968699",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Real Estate Solutions 353",
+        "category": "Real Estate",
+        "city": "Pune",
+        "address": "810, Sami Road",
+        "phone": "07680588618",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Retail Studio 354",
+        "category": "Retail",
+        "city": "Delhi",
+        "address": "H.No. 886\nSrinivas Zila",
+        "phone": "06326515305",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Finance Point 355",
+        "category": "Finance",
+        "city": "Bengaluru",
+        "address": "12/325, Kunda",
+        "phone": "1958647253",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Restaurant Point 356",
+        "category": "Restaurant",
+        "city": "Pune",
+        "address": "17, Sharaf Ganj",
+        "phone": "00933803466",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Restaurant Group 357",
+        "category": "Restaurant",
+        "city": "Bengaluru",
+        "address": "548, Jhaveri Chowk",
+        "phone": "04800729907",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Education Center 358",
+        "category": "Education",
+        "city": "Kochi",
+        "address": "H.No. 553\nBassi Road",
+        "phone": "04546550290",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Travel Solutions 359",
+        "category": "Travel",
+        "city": "Hyderabad",
+        "address": "11/916, Modi Street",
+        "phone": "7910785439",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Restaurant Studio 360",
+        "category": "Restaurant",
+        "city": "Jaipur",
+        "address": "304, Sami Nagar",
+        "phone": "+916656632047",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Education Point 361",
+        "category": "Education",
+        "city": "Delhi",
+        "address": "27\nSuresh Street",
+        "phone": "0664809498",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Real Estate Group 362",
+        "category": "Real Estate",
+        "city": "Kolkata",
+        "address": "H.No. 709, Borra Road",
+        "phone": "07409568467",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Automobile Point 363",
+        "category": "Automobile",
+        "city": "Kochi",
+        "address": "H.No. 09\nNigam Road",
+        "phone": "+916397874602",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Automobile Studio 364",
+        "category": "Automobile",
+        "city": "Jaipur",
+        "address": "22/690\nButala Circle",
+        "phone": "9131816015",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal IT Services Solutions 365",
+        "category": "IT Services",
+        "city": "Pune",
+        "address": "966\nPrashad Chowk",
+        "phone": "+914788465227",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global IT Services Services 366",
+        "category": "IT Services",
+        "city": "Coimbatore",
+        "address": "H.No. 302\nDivan Zila",
+        "phone": "8785680396",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Retail Group 367",
+        "category": "Retail",
+        "city": "Bengaluru",
+        "address": "48, Chokshi Street",
+        "phone": "8121790934",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Retail Studio 368",
+        "category": "Retail",
+        "city": "Coimbatore",
+        "address": "83/54\nOm Road",
+        "phone": "07331470582",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Finance Center 369",
+        "category": "Finance",
+        "city": "Coimbatore",
+        "address": "86/79\nSodhi Road",
+        "phone": "01563744401",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Real Estate Group 370",
+        "category": "Real Estate",
+        "city": "Delhi",
+        "address": "H.No. 66, Rau Ganj",
+        "phone": "9217807863",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Finance Group 371",
+        "category": "Finance",
+        "city": "Chennai",
+        "address": "33/536, Kala",
+        "phone": "9032960819",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Automobile Group 372",
+        "category": "Automobile",
+        "city": "Mumbai",
+        "address": "45/91, Mangat Nagar",
+        "phone": "9945224965",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Restaurant Group 373",
+        "category": "Restaurant",
+        "city": "Jaipur",
+        "address": "39\nRama Marg",
+        "phone": "01541323730",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Restaurant Center 374",
+        "category": "Restaurant",
+        "city": "Coimbatore",
+        "address": "H.No. 88, Nazareth Nagar",
+        "phone": "1176862784",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Retail Studio 375",
+        "category": "Retail",
+        "city": "Coimbatore",
+        "address": "49/014, Parsa Road",
+        "phone": "+919473362791",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Real Estate Center 376",
+        "category": "Real Estate",
+        "city": "Delhi",
+        "address": "43/788\nBhatnagar Chowk",
+        "phone": "09582389173",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Restaurant Hub 377",
+        "category": "Restaurant",
+        "city": "Kolkata",
+        "address": "H.No. 08\nD’Alia Road",
+        "phone": "02978661732",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Healthcare Point 378",
+        "category": "Healthcare",
+        "city": "Kolkata",
+        "address": "14/575\nWali Road",
+        "phone": "+913661130639",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Education Enterprises 379",
+        "category": "Education",
+        "city": "Jaipur",
+        "address": "648, Goyal Ganj",
+        "phone": "00661910599",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Retail Solutions 380",
+        "category": "Retail",
+        "city": "Hyderabad",
+        "address": "902, Nanda Zila",
+        "phone": "08018496441",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Education Center 381",
+        "category": "Education",
+        "city": "Kochi",
+        "address": "736\nKakar Chowk",
+        "phone": "00327955741",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Retail Hub 382",
+        "category": "Retail",
+        "city": "Bengaluru",
+        "address": "H.No. 51, Kanda Path",
+        "phone": "01986334088",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Retail Studio 383",
+        "category": "Retail",
+        "city": "Kolkata",
+        "address": "39\nBhardwaj Marg",
+        "phone": "1660232869",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite IT Services Solutions 384",
+        "category": "IT Services",
+        "city": "Delhi",
+        "address": "H.No. 655\nBaral Ganj",
+        "phone": "4027032107",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Finance Group 385",
+        "category": "Finance",
+        "city": "Bengaluru",
+        "address": "58/304\nNatt Street",
+        "phone": "04695036903",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Real Estate Services 386",
+        "category": "Real Estate",
+        "city": "Chennai",
+        "address": "22/52, Suri Circle",
+        "phone": "09375382669",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green IT Services Agency 387",
+        "category": "IT Services",
+        "city": "Hyderabad",
+        "address": "52, Bhargava Zila",
+        "phone": "1038344944",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Travel Agency 388",
+        "category": "Travel",
+        "city": "Chennai",
+        "address": "H.No. 466, Warrior Street",
+        "phone": "07736640450",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Finance Group 389",
+        "category": "Finance",
+        "city": "Coimbatore",
+        "address": "H.No. 51, Lalla Nagar",
+        "phone": "1897839066",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Fitness Hub 390",
+        "category": "Fitness",
+        "city": "Mumbai",
+        "address": "78/90, Bhatti Chowk",
+        "phone": "04009135122",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Travel Center 391",
+        "category": "Travel",
+        "city": "Bengaluru",
+        "address": "H.No. 257\nOza",
+        "phone": "8807113440",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Education Studio 392",
+        "category": "Education",
+        "city": "Delhi",
+        "address": "51\nNaidu Marg",
+        "phone": "06688172645",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Healthcare Enterprises 393",
+        "category": "Healthcare",
+        "city": "Delhi",
+        "address": "35/60\nGrover Street",
+        "phone": "2291854145",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Automobile Enterprises 394",
+        "category": "Automobile",
+        "city": "Coimbatore",
+        "address": "H.No. 38\nSridhar Chowk",
+        "phone": "+917347883744",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Fitness Hub 395",
+        "category": "Fitness",
+        "city": "Bengaluru",
+        "address": "98/95, Master Chowk",
+        "phone": "5389500159",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Automobile Enterprises 396",
+        "category": "Automobile",
+        "city": "Mumbai",
+        "address": "H.No. 512\nMalhotra",
+        "phone": "07055904542",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Travel Agency 397",
+        "category": "Travel",
+        "city": "Kochi",
+        "address": "H.No. 58\nNori Chowk",
+        "phone": "05798838537",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Restaurant Point 398",
+        "category": "Restaurant",
+        "city": "Coimbatore",
+        "address": "11/97\nDara Circle",
+        "phone": "+919184233097",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Travel Enterprises 399",
+        "category": "Travel",
+        "city": "Coimbatore",
+        "address": "53/18\nKara Ganj",
+        "phone": "03667319810",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Fitness Center 400",
+        "category": "Fitness",
+        "city": "Pune",
+        "address": "H.No. 01\nRatti Marg",
+        "phone": "+914220104202",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Travel Agency 401",
+        "category": "Travel",
+        "city": "Hyderabad",
+        "address": "72, Bajwa Nagar",
+        "phone": "+918222440450",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Restaurant Enterprises 402",
+        "category": "Restaurant",
+        "city": "Pune",
+        "address": "45\nSrinivas Road",
+        "phone": "+915047034575",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Finance Agency 403",
+        "category": "Finance",
+        "city": "Coimbatore",
+        "address": "70/74\nGole Path",
+        "phone": "+918291807560",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Fitness Enterprises 404",
+        "category": "Fitness",
+        "city": "Pune",
+        "address": "52/498\nLoyal Zila",
+        "phone": "0260269096",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Real Estate Agency 405",
+        "category": "Real Estate",
+        "city": "Delhi",
+        "address": "888, Batta Nagar",
+        "phone": "+918280252052",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Fitness Enterprises 406",
+        "category": "Fitness",
+        "city": "Kolkata",
+        "address": "36/45\nSandal Road",
+        "phone": "2135320977",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Real Estate Agency 407",
+        "category": "Real Estate",
+        "city": "Pune",
+        "address": "07/139\nShroff Street",
+        "phone": "9746067347",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Finance Center 408",
+        "category": "Finance",
+        "city": "Kochi",
+        "address": "H.No. 27, Gupta Chowk",
+        "phone": "8202410134",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Automobile Group 409",
+        "category": "Automobile",
+        "city": "Hyderabad",
+        "address": "102\nBal Marg",
+        "phone": "2186922475",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Finance Hub 410",
+        "category": "Finance",
+        "city": "Hyderabad",
+        "address": "H.No. 225, Lala Path",
+        "phone": "9246720925",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Finance Point 411",
+        "category": "Finance",
+        "city": "Coimbatore",
+        "address": "10/08\nKaur Chowk",
+        "phone": "08736322610",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Real Estate Solutions 412",
+        "category": "Real Estate",
+        "city": "Mumbai",
+        "address": "79/87, Pillai Zila",
+        "phone": "+913401173857",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Retail Agency 413",
+        "category": "Retail",
+        "city": "Delhi",
+        "address": "H.No. 749\nSaha Street",
+        "phone": "6377060792",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Travel Point 414",
+        "category": "Travel",
+        "city": "Hyderabad",
+        "address": "65/956\nChauhan Circle",
+        "phone": "07121055545",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Fitness Solutions 415",
+        "category": "Fitness",
+        "city": "Bengaluru",
+        "address": "H.No. 254, Oommen",
+        "phone": "+914985127036",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Real Estate Point 416",
+        "category": "Real Estate",
+        "city": "Coimbatore",
+        "address": "330\nHayer Ganj",
+        "phone": "6984397173",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Healthcare Enterprises 417",
+        "category": "Healthcare",
+        "city": "Pune",
+        "address": "370\nDugal Road",
+        "phone": "9887983636",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Real Estate Agency 418",
+        "category": "Real Estate",
+        "city": "Mumbai",
+        "address": "H.No. 481, Krishnamurthy Nagar",
+        "phone": "07429629161",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Travel Group 419",
+        "category": "Travel",
+        "city": "Chennai",
+        "address": "09/101\nBath",
+        "phone": "+911875962559",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Real Estate Hub 420",
+        "category": "Real Estate",
+        "city": "Kolkata",
+        "address": "H.No. 34\nSen",
+        "phone": "00569278780",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Education Point 421",
+        "category": "Education",
+        "city": "Mumbai",
+        "address": "92\nDe Zila",
+        "phone": "06287253410",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Retail Enterprises 422",
+        "category": "Retail",
+        "city": "Hyderabad",
+        "address": "H.No. 56\nIyer Street",
+        "phone": "3076274249",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Healthcare Enterprises 423",
+        "category": "Healthcare",
+        "city": "Delhi",
+        "address": "H.No. 786\nBansal Street",
+        "phone": "+910758412677",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Restaurant Group 424",
+        "category": "Restaurant",
+        "city": "Hyderabad",
+        "address": "H.No. 84\nChhabra Nagar",
+        "phone": "04019633610",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Education Hub 425",
+        "category": "Education",
+        "city": "Hyderabad",
+        "address": "H.No. 51, Sankar Zila",
+        "phone": "01191164396",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Education Center 426",
+        "category": "Education",
+        "city": "Chennai",
+        "address": "18/64\nRaghavan Nagar",
+        "phone": "03907387827",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Automobile Services 427",
+        "category": "Automobile",
+        "city": "Kolkata",
+        "address": "H.No. 97\nWarrior Road",
+        "phone": "1158422027",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite IT Services Studio 428",
+        "category": "IT Services",
+        "city": "Chennai",
+        "address": "H.No. 151\nRaghavan Road",
+        "phone": "7776011892",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite IT Services Associates 429",
+        "category": "IT Services",
+        "city": "Mumbai",
+        "address": "H.No. 546\nMallick Marg",
+        "phone": "+913175224797",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Automobile Group 430",
+        "category": "Automobile",
+        "city": "Hyderabad",
+        "address": "09/35, Mittal Chowk",
+        "phone": "08405845118",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green IT Services Hub 431",
+        "category": "IT Services",
+        "city": "Pune",
+        "address": "H.No. 73\nMahajan Marg",
+        "phone": "06880332983",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Fitness Solutions 432",
+        "category": "Fitness",
+        "city": "Bengaluru",
+        "address": "35/493\nVenkatesh Chowk",
+        "phone": "2243046457",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Restaurant Agency 433",
+        "category": "Restaurant",
+        "city": "Pune",
+        "address": "H.No. 66\nButala Chowk",
+        "phone": "+918256626189",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Automobile Agency 434",
+        "category": "Automobile",
+        "city": "Bengaluru",
+        "address": "H.No. 93\nBuch",
+        "phone": "8128519721",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Fitness Enterprises 435",
+        "category": "Fitness",
+        "city": "Kolkata",
+        "address": "25, Doshi Road",
+        "phone": "2547949947",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Retail Hub 436",
+        "category": "Retail",
+        "city": "Hyderabad",
+        "address": "797\nGola",
+        "phone": "8523134787",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Retail Studio 437",
+        "category": "Retail",
+        "city": "Pune",
+        "address": "37/14\nDasgupta Path",
+        "phone": "06402235343",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Real Estate Studio 438",
+        "category": "Real Estate",
+        "city": "Bengaluru",
+        "address": "H.No. 45\nGill Marg",
+        "phone": "9697748118",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Restaurant Point 439",
+        "category": "Restaurant",
+        "city": "Chennai",
+        "address": "31\nNigam Road",
+        "phone": "4932388338",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Automobile Hub 440",
+        "category": "Automobile",
+        "city": "Delhi",
+        "address": "48/335\nPanchal Chowk",
+        "phone": "5476357343",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Real Estate Group 441",
+        "category": "Real Estate",
+        "city": "Coimbatore",
+        "address": "84, Bahri Nagar",
+        "phone": "2853077102",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Real Estate Group 442",
+        "category": "Real Estate",
+        "city": "Delhi",
+        "address": "07/213, Sathe",
+        "phone": "+914508300188",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Restaurant Group 443",
+        "category": "Restaurant",
+        "city": "Mumbai",
+        "address": "782, Pillay Path",
+        "phone": "+918327878584",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Automobile Hub 444",
+        "category": "Automobile",
+        "city": "Jaipur",
+        "address": "H.No. 56, Bose Circle",
+        "phone": "04407750882",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Restaurant Studio 445",
+        "category": "Restaurant",
+        "city": "Kochi",
+        "address": "55\nPeri Street",
+        "phone": "04733958940",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Retail Services 446",
+        "category": "Retail",
+        "city": "Delhi",
+        "address": "556\nKeer Ganj",
+        "phone": "1518408312",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Healthcare Enterprises 447",
+        "category": "Healthcare",
+        "city": "Mumbai",
+        "address": "89, Baral Marg",
+        "phone": "6330741535",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Restaurant Center 448",
+        "category": "Restaurant",
+        "city": "Chennai",
+        "address": "89/03\nKaul Path",
+        "phone": "05396091084",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Retail Enterprises 449",
+        "category": "Retail",
+        "city": "Chennai",
+        "address": "H.No. 19, Wali Ganj",
+        "phone": "7643229865",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Retail Solutions 450",
+        "category": "Retail",
+        "city": "Chennai",
+        "address": "910, Dutta Street",
+        "phone": "01070791730",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Education Center 451",
+        "category": "Education",
+        "city": "Kochi",
+        "address": "H.No. 11, Mishra Path",
+        "phone": "01876637116",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Automobile Enterprises 452",
+        "category": "Automobile",
+        "city": "Coimbatore",
+        "address": "24\nWarrior Road",
+        "phone": "8580475151",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Education Associates 453",
+        "category": "Education",
+        "city": "Delhi",
+        "address": "39/74\nKorpal Marg",
+        "phone": "07090595134",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Automobile Studio 454",
+        "category": "Automobile",
+        "city": "Bengaluru",
+        "address": "10, Dalal Road",
+        "phone": "+914546902700",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Restaurant Associates 455",
+        "category": "Restaurant",
+        "city": "Hyderabad",
+        "address": "H.No. 12, Gera Chowk",
+        "phone": "+913405456584",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Real Estate Enterprises 456",
+        "category": "Real Estate",
+        "city": "Hyderabad",
+        "address": "955\nBajwa Zila",
+        "phone": "09445486442",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Automobile Group 457",
+        "category": "Automobile",
+        "city": "Hyderabad",
+        "address": "44/54, Patil",
+        "phone": "+914897539016",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Healthcare Studio 458",
+        "category": "Healthcare",
+        "city": "Delhi",
+        "address": "769\nPeri Ganj",
+        "phone": "+918384069752",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Education Point 459",
+        "category": "Education",
+        "city": "Delhi",
+        "address": "H.No. 758\nBansal Marg",
+        "phone": "4925875071",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Finance Studio 460",
+        "category": "Finance",
+        "city": "Jaipur",
+        "address": "98/73\nDhawan",
+        "phone": "+917038981899",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Finance Point 461",
+        "category": "Finance",
+        "city": "Delhi",
+        "address": "62/12, Kota Nagar",
+        "phone": "8681634414",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Healthcare Enterprises 462",
+        "category": "Healthcare",
+        "city": "Kolkata",
+        "address": "29/11, Luthra Chowk",
+        "phone": "6328881217",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban IT Services Point 463",
+        "category": "IT Services",
+        "city": "Coimbatore",
+        "address": "50/44, Dhawan Nagar",
+        "phone": "04705992757",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Automobile Hub 464",
+        "category": "Automobile",
+        "city": "Delhi",
+        "address": "93/745, Sridhar Zila",
+        "phone": "+916454292914",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Real Estate Point 465",
+        "category": "Real Estate",
+        "city": "Delhi",
+        "address": "84\nPatla",
+        "phone": "5164957095",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Education Enterprises 466",
+        "category": "Education",
+        "city": "Chennai",
+        "address": "16/61, Dada Road",
+        "phone": "5707087169",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Retail Services 467",
+        "category": "Retail",
+        "city": "Kochi",
+        "address": "H.No. 916\nKhatri Street",
+        "phone": "01209804640",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Finance Hub 468",
+        "category": "Finance",
+        "city": "Delhi",
+        "address": "H.No. 33, Sundaram Chowk",
+        "phone": "+913381146865",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Travel Group 469",
+        "category": "Travel",
+        "city": "Pune",
+        "address": "H.No. 611, Rao Chowk",
+        "phone": "08042463010",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Finance Point 470",
+        "category": "Finance",
+        "city": "Kolkata",
+        "address": "H.No. 99\nRamanathan Street",
+        "phone": "2876546476",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Automobile Agency 471",
+        "category": "Automobile",
+        "city": "Coimbatore",
+        "address": "264, Chhabra Zila",
+        "phone": "00985071450",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Finance Point 472",
+        "category": "Finance",
+        "city": "Chennai",
+        "address": "H.No. 72, Kaur Marg",
+        "phone": "9398488845",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Automobile Studio 473",
+        "category": "Automobile",
+        "city": "Coimbatore",
+        "address": "44, Chaudhry Nagar",
+        "phone": "4279367110",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime IT Services Enterprises 474",
+        "category": "IT Services",
+        "city": "Coimbatore",
+        "address": "63/940, Ghose Street",
+        "phone": "+914735479619",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Real Estate Services 475",
+        "category": "Real Estate",
+        "city": "Jaipur",
+        "address": "96, Madan Ganj",
+        "phone": "0334122574",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Finance Associates 476",
+        "category": "Finance",
+        "city": "Kolkata",
+        "address": "H.No. 20, Hayre",
+        "phone": "00473552151",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Travel Agency 477",
+        "category": "Travel",
+        "city": "Kochi",
+        "address": "H.No. 88\nBanik",
+        "phone": "00007931119",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime IT Services Hub 478",
+        "category": "IT Services",
+        "city": "Hyderabad",
+        "address": "088, Dalal",
+        "phone": "0894073317",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Education Center 479",
+        "category": "Education",
+        "city": "Mumbai",
+        "address": "077\nBumb Path",
+        "phone": "+913225776530",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Fitness Point 480",
+        "category": "Fitness",
+        "city": "Kolkata",
+        "address": "88/61, Hayer Street",
+        "phone": "3442932804",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Restaurant Enterprises 481",
+        "category": "Restaurant",
+        "city": "Pune",
+        "address": "106\nChakrabarti Ganj",
+        "phone": "+917168721127",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Finance Studio 482",
+        "category": "Finance",
+        "city": "Bengaluru",
+        "address": "68/235\nBajaj Path",
+        "phone": "03943591621",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Education Associates 483",
+        "category": "Education",
+        "city": "Pune",
+        "address": "H.No. 98, Pradhan Marg",
+        "phone": "08330840120",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Travel Enterprises 484",
+        "category": "Travel",
+        "city": "Hyderabad",
+        "address": "H.No. 57\nKala Circle",
+        "phone": "01890008738",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global IT Services Enterprises 485",
+        "category": "IT Services",
+        "city": "Chennai",
+        "address": "H.No. 309\nGaba Road",
+        "phone": "+912567556748",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Finance Enterprises 486",
+        "category": "Finance",
+        "city": "Hyderabad",
+        "address": "H.No. 386\nDugar Path",
+        "phone": "1345095761",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Education Center 487",
+        "category": "Education",
+        "city": "Delhi",
+        "address": "646, Mohanty Chowk",
+        "phone": "04745490918",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Restaurant Studio 488",
+        "category": "Restaurant",
+        "city": "Kolkata",
+        "address": "H.No. 412\nChandra Circle",
+        "phone": "06697437889",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Finance Point 489",
+        "category": "Finance",
+        "city": "Hyderabad",
+        "address": "H.No. 23\nPradhan Path",
+        "phone": "7422914555",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Finance Group 490",
+        "category": "Finance",
+        "city": "Coimbatore",
+        "address": "H.No. 03\nNatarajan Nagar",
+        "phone": "+917820325738",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Real Estate Group 491",
+        "category": "Real Estate",
+        "city": "Pune",
+        "address": "26\nGulati Circle",
+        "phone": "+915507376037",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Healthcare Hub 492",
+        "category": "Healthcare",
+        "city": "Bengaluru",
+        "address": "H.No. 37\nNanda Ganj",
+        "phone": "+914114513396",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Fitness Solutions 493",
+        "category": "Fitness",
+        "city": "Chennai",
+        "address": "46/11, Suri",
+        "phone": "6651167142",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Automobile Agency 494",
+        "category": "Automobile",
+        "city": "Pune",
+        "address": "99/186, Rout Nagar",
+        "phone": "+910767416279",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Travel Point 495",
+        "category": "Travel",
+        "city": "Pune",
+        "address": "70/53\nSarma Nagar",
+        "phone": "03006140901",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Finance Hub 496",
+        "category": "Finance",
+        "city": "Bengaluru",
+        "address": "76/180, Shroff Nagar",
+        "phone": "03319212948",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Automobile Agency 497",
+        "category": "Automobile",
+        "city": "Chennai",
+        "address": "455\nBawa Street",
+        "phone": "+916645834417",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Automobile Group 498",
+        "category": "Automobile",
+        "city": "Pune",
+        "address": "185, Bera Circle",
+        "phone": "01044307917",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Fitness Point 499",
+        "category": "Fitness",
+        "city": "Hyderabad",
+        "address": "80/98\nGera Road",
+        "phone": "7324523391",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Healthcare Group 500",
+        "category": "Healthcare",
+        "city": "Kochi",
+        "address": "H.No. 32, Dewan Street",
+        "phone": "1240149835",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Restaurant Point 501",
+        "category": "Restaurant",
+        "city": "Bengaluru",
+        "address": "H.No. 569\nKadakia Street",
+        "phone": "8474547277",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban IT Services Point 502",
+        "category": "IT Services",
+        "city": "Kolkata",
+        "address": "H.No. 307\nKhalsa Nagar",
+        "phone": "2675390675",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Automobile Enterprises 503",
+        "category": "Automobile",
+        "city": "Chennai",
+        "address": "H.No. 22, Kumar",
+        "phone": "04938101089",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Restaurant Services 504",
+        "category": "Restaurant",
+        "city": "Mumbai",
+        "address": "66, Pandya Zila",
+        "phone": "3260054406",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Finance Point 505",
+        "category": "Finance",
+        "city": "Jaipur",
+        "address": "H.No. 407\nKoshy",
+        "phone": "+917925332905",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Travel Studio 506",
+        "category": "Travel",
+        "city": "Kochi",
+        "address": "467\nMerchant Path",
+        "phone": "03272846291",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Finance Services 507",
+        "category": "Finance",
+        "city": "Jaipur",
+        "address": "12/466, Chandran Marg",
+        "phone": "+915147246430",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Education Hub 508",
+        "category": "Education",
+        "city": "Delhi",
+        "address": "H.No. 90\nGrewal Ganj",
+        "phone": "0449601826",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Automobile Services 509",
+        "category": "Automobile",
+        "city": "Kolkata",
+        "address": "41/854\nBarad Ganj",
+        "phone": "7681520501",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Education Enterprises 510",
+        "category": "Education",
+        "city": "Hyderabad",
+        "address": "H.No. 66\nBhavsar Nagar",
+        "phone": "2521771742",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Fitness Solutions 511",
+        "category": "Fitness",
+        "city": "Hyderabad",
+        "address": "54/79\nParekh Marg",
+        "phone": "03411436487",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Education Agency 512",
+        "category": "Education",
+        "city": "Pune",
+        "address": "H.No. 226\nSawhney Ganj",
+        "phone": "4503490436",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Healthcare Services 513",
+        "category": "Healthcare",
+        "city": "Kolkata",
+        "address": "217\nShroff Zila",
+        "phone": "+912380546460",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Fitness Studio 514",
+        "category": "Fitness",
+        "city": "Kochi",
+        "address": "H.No. 858, Sundaram Circle",
+        "phone": "3732409957",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Automobile Agency 515",
+        "category": "Automobile",
+        "city": "Hyderabad",
+        "address": "19/191, Ahluwalia Road",
+        "phone": "5169244896",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Education Solutions 516",
+        "category": "Education",
+        "city": "Chennai",
+        "address": "46/33, Bir Road",
+        "phone": "+911355614705",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Healthcare Center 517",
+        "category": "Healthcare",
+        "city": "Mumbai",
+        "address": "46/22, Guha",
+        "phone": "4494660637",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Restaurant Center 518",
+        "category": "Restaurant",
+        "city": "Jaipur",
+        "address": "H.No. 691, Rajagopalan Marg",
+        "phone": "5222897679",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Real Estate Studio 519",
+        "category": "Real Estate",
+        "city": "Chennai",
+        "address": "425, Suri Marg",
+        "phone": "0885261368",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Real Estate Studio 520",
+        "category": "Real Estate",
+        "city": "Hyderabad",
+        "address": "95, Rao Circle",
+        "phone": "+912393177103",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Healthcare Point 521",
+        "category": "Healthcare",
+        "city": "Coimbatore",
+        "address": "65/56\nRadhakrishnan Zila",
+        "phone": "3273132035",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global IT Services Point 522",
+        "category": "IT Services",
+        "city": "Pune",
+        "address": "H.No. 33, Wagle Nagar",
+        "phone": "5941113731",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Finance Center 523",
+        "category": "Finance",
+        "city": "Kolkata",
+        "address": "117\nKalita Road",
+        "phone": "05569468347",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Travel Center 524",
+        "category": "Travel",
+        "city": "Jaipur",
+        "address": "21\nWalla",
+        "phone": "01336185505",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Fitness Associates 525",
+        "category": "Fitness",
+        "city": "Pune",
+        "address": "H.No. 63, Kota Marg",
+        "phone": "1175144474",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Restaurant Agency 526",
+        "category": "Restaurant",
+        "city": "Hyderabad",
+        "address": "49/362, Bhatt Street",
+        "phone": "6081955237",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Automobile Associates 527",
+        "category": "Automobile",
+        "city": "Mumbai",
+        "address": "H.No. 35\nBhattacharyya Nagar",
+        "phone": "+910234983842",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Automobile Studio 528",
+        "category": "Automobile",
+        "city": "Coimbatore",
+        "address": "H.No. 00, Om Nagar",
+        "phone": "04564880590",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Finance Associates 529",
+        "category": "Finance",
+        "city": "Delhi",
+        "address": "653\nDivan Ganj",
+        "phone": "03502032636",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Real Estate Hub 530",
+        "category": "Real Estate",
+        "city": "Hyderabad",
+        "address": "73, Dara Ganj",
+        "phone": "+917676511124",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Real Estate Group 531",
+        "category": "Real Estate",
+        "city": "Pune",
+        "address": "363, Deep Chowk",
+        "phone": "09741313204",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Education Solutions 532",
+        "category": "Education",
+        "city": "Jaipur",
+        "address": "H.No. 708\nWagle Ganj",
+        "phone": "3746767789",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Healthcare Services 533",
+        "category": "Healthcare",
+        "city": "Hyderabad",
+        "address": "H.No. 596\nNadig",
+        "phone": "0166214741",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Automobile Center 534",
+        "category": "Automobile",
+        "city": "Hyderabad",
+        "address": "H.No. 96, Mistry Ganj",
+        "phone": "02057727104",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Automobile Agency 535",
+        "category": "Automobile",
+        "city": "Kolkata",
+        "address": "H.No. 78, Barman",
+        "phone": "5575942423",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Education Studio 536",
+        "category": "Education",
+        "city": "Jaipur",
+        "address": "H.No. 296, Bhalla Path",
+        "phone": "8765006004",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Education Services 537",
+        "category": "Education",
+        "city": "Chennai",
+        "address": "443\nMutti Street",
+        "phone": "09404642353",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Retail Agency 538",
+        "category": "Retail",
+        "city": "Delhi",
+        "address": "615\nSibal Marg",
+        "phone": "+910284233080",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Retail Enterprises 539",
+        "category": "Retail",
+        "city": "Chennai",
+        "address": "33/877\nDhar Ganj",
+        "phone": "03211585438",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Retail Services 540",
+        "category": "Retail",
+        "city": "Hyderabad",
+        "address": "07/18\nNarain Circle",
+        "phone": "01365424182",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Retail Associates 541",
+        "category": "Retail",
+        "city": "Kochi",
+        "address": "H.No. 302, Iyer Chowk",
+        "phone": "+916457066094",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Restaurant Hub 542",
+        "category": "Restaurant",
+        "city": "Mumbai",
+        "address": "318\nJoshi",
+        "phone": "3633230946",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime IT Services Solutions 543",
+        "category": "IT Services",
+        "city": "Pune",
+        "address": "47/85\nBasak Chowk",
+        "phone": "05306952978",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Education Services 544",
+        "category": "Education",
+        "city": "Coimbatore",
+        "address": "78/832\nDeshmukh",
+        "phone": "00834130588",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Finance Point 545",
+        "category": "Finance",
+        "city": "Coimbatore",
+        "address": "37, Bail Ganj",
+        "phone": "5022870871",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Fitness Solutions 546",
+        "category": "Fitness",
+        "city": "Kochi",
+        "address": "H.No. 446, Kothari Road",
+        "phone": "0597827910",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Restaurant Enterprises 547",
+        "category": "Restaurant",
+        "city": "Hyderabad",
+        "address": "03/413, Grewal Zila",
+        "phone": "04904390153",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Healthcare Services 548",
+        "category": "Healthcare",
+        "city": "Bengaluru",
+        "address": "H.No. 349\nBhatt Chowk",
+        "phone": "6917382748",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global IT Services Enterprises 549",
+        "category": "IT Services",
+        "city": "Pune",
+        "address": "75/82, Gaba Zila",
+        "phone": "+914088562249",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Travel Enterprises 550",
+        "category": "Travel",
+        "city": "Pune",
+        "address": "165, Dube Street",
+        "phone": "02373263869",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Real Estate Associates 551",
+        "category": "Real Estate",
+        "city": "Chennai",
+        "address": "67/72\nGrewal",
+        "phone": "03180576082",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green IT Services Solutions 552",
+        "category": "IT Services",
+        "city": "Coimbatore",
+        "address": "54/213\nRaju Circle",
+        "phone": "5129813888",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Real Estate Services 553",
+        "category": "Real Estate",
+        "city": "Kochi",
+        "address": "21/51\nShukla Ganj",
+        "phone": "4860309140",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Real Estate Center 554",
+        "category": "Real Estate",
+        "city": "Bengaluru",
+        "address": "H.No. 07, Trivedi Chowk",
+        "phone": "06770434209",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Retail Point 555",
+        "category": "Retail",
+        "city": "Kolkata",
+        "address": "36/31\nMander Circle",
+        "phone": "00018079252",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Travel Agency 556",
+        "category": "Travel",
+        "city": "Hyderabad",
+        "address": "44/270, Ranganathan Road",
+        "phone": "8835905323",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Healthcare Services 557",
+        "category": "Healthcare",
+        "city": "Pune",
+        "address": "H.No. 84\nBumb Zila",
+        "phone": "+912850891798",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Healthcare Solutions 558",
+        "category": "Healthcare",
+        "city": "Delhi",
+        "address": "597\nRastogi Street",
+        "phone": "5584413798",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Fitness Studio 559",
+        "category": "Fitness",
+        "city": "Bengaluru",
+        "address": "919\nPrasad Street",
+        "phone": "6018700803",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Finance Services 560",
+        "category": "Finance",
+        "city": "Kochi",
+        "address": "58, Dhar Chowk",
+        "phone": "00824514044",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Retail Studio 561",
+        "category": "Retail",
+        "city": "Jaipur",
+        "address": "H.No. 141, Vasa Street",
+        "phone": "+914792092843",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Urban Retail Group 562",
+        "category": "Retail",
+        "city": "Chennai",
+        "address": "H.No. 725\nBoase Ganj",
+        "phone": "9422761681",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Travel Agency 563",
+        "category": "Travel",
+        "city": "Pune",
+        "address": "75/756\nDate Marg",
+        "phone": "+912874275379",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Restaurant Hub 564",
+        "category": "Restaurant",
+        "city": "Jaipur",
+        "address": "70, Solanki",
+        "phone": "0202163919",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Finance Enterprises 565",
+        "category": "Finance",
+        "city": "Hyderabad",
+        "address": "H.No. 50\nVora Street",
+        "phone": "+917877203678",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Finance Agency 566",
+        "category": "Finance",
+        "city": "Mumbai",
+        "address": "H.No. 03, Yogi",
+        "phone": "+916993434128",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Restaurant Enterprises 567",
+        "category": "Restaurant",
+        "city": "Pune",
+        "address": "19/37\nMukhopadhyay",
+        "phone": "0834851140",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Finance Center 568",
+        "category": "Finance",
+        "city": "Delhi",
+        "address": "16/23\nYadav Road",
+        "phone": "+917166026121",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart IT Services Hub 569",
+        "category": "IT Services",
+        "city": "Kolkata",
+        "address": "794, Dixit Marg",
+        "phone": "06818277702",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Retail Center 570",
+        "category": "Retail",
+        "city": "Delhi",
+        "address": "H.No. 16, Nayak Chowk",
+        "phone": "7297753904",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green IT Services Group 571",
+        "category": "IT Services",
+        "city": "Jaipur",
+        "address": "973, Dalal Marg",
+        "phone": "0045911098",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Travel Solutions 572",
+        "category": "Travel",
+        "city": "Delhi",
+        "address": "59/950, Yohannan",
+        "phone": "09584866309",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Healthcare Center 573",
+        "category": "Healthcare",
+        "city": "Kolkata",
+        "address": "39/292, Kapadia Circle",
+        "phone": "05624635065",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Restaurant Group 574",
+        "category": "Restaurant",
+        "city": "Jaipur",
+        "address": "38/166, Radhakrishnan Path",
+        "phone": "0628019782",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Finance Agency 575",
+        "category": "Finance",
+        "city": "Bengaluru",
+        "address": "16/703, Bala Ganj",
+        "phone": "+919224091065",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Restaurant Group 576",
+        "category": "Restaurant",
+        "city": "Kolkata",
+        "address": "799, Bansal Marg",
+        "phone": "3731838856",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Real Estate Point 577",
+        "category": "Real Estate",
+        "city": "Jaipur",
+        "address": "01, Saini Street",
+        "phone": "7596291320",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Finance Group 578",
+        "category": "Finance",
+        "city": "Jaipur",
+        "address": "701\nPandit",
+        "phone": "+916730206456",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Restaurant Associates 579",
+        "category": "Restaurant",
+        "city": "Kochi",
+        "address": "H.No. 77\nBiswas Chowk",
+        "phone": "7521246240",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Automobile Point 580",
+        "category": "Automobile",
+        "city": "Hyderabad",
+        "address": "H.No. 76, Majumdar Circle",
+        "phone": "+912333551631",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Retail Services 581",
+        "category": "Retail",
+        "city": "Hyderabad",
+        "address": "32/16, Joshi Marg",
+        "phone": "+912982746585",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Automobile Enterprises 582",
+        "category": "Automobile",
+        "city": "Hyderabad",
+        "address": "97/020, Kala Nagar",
+        "phone": "06108808578",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Automobile Solutions 583",
+        "category": "Automobile",
+        "city": "Delhi",
+        "address": "48/785\nShroff Street",
+        "phone": "9785228985",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal Fitness Solutions 584",
+        "category": "Fitness",
+        "city": "Kolkata",
+        "address": "H.No. 25, Prabhu Zila",
+        "phone": "+914276912097",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Automobile Agency 585",
+        "category": "Automobile",
+        "city": "Pune",
+        "address": "46/71, Bansal Ganj",
+        "phone": "09789056733",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Automobile Hub 586",
+        "category": "Automobile",
+        "city": "Chennai",
+        "address": "H.No. 710, Wali Zila",
+        "phone": "+916268192203",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Modern Healthcare Enterprises 587",
+        "category": "Healthcare",
+        "city": "Hyderabad",
+        "address": "93/91, Padmanabhan Path",
+        "phone": "+912845221757",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Royal IT Services Center 588",
+        "category": "IT Services",
+        "city": "Coimbatore",
+        "address": "657\nKeer Path",
+        "phone": "02049803018",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Bright Fitness Group 589",
+        "category": "Fitness",
+        "city": "Hyderabad",
+        "address": "186, Iyer Marg",
+        "phone": "+916094031246",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Retail Services 590",
+        "category": "Retail",
+        "city": "Jaipur",
+        "address": "17, Natt Ganj",
+        "phone": "9006635358",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Prime Real Estate Associates 591",
+        "category": "Real Estate",
+        "city": "Pune",
+        "address": "517\nSethi Street",
+        "phone": "2155775286",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Smart Real Estate Agency 592",
+        "category": "Real Estate",
+        "city": "Bengaluru",
+        "address": "840, Iyengar Circle",
+        "phone": "+919596848223",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Green Finance Center 593",
+        "category": "Finance",
+        "city": "Delhi",
+        "address": "143, Bandi Chowk",
+        "phone": "00199008036",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Real Estate Point 594",
+        "category": "Real Estate",
+        "city": "Kochi",
+        "address": "37/955\nGhosh Ganj",
+        "phone": "+917212182678",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Restaurant Hub 595",
+        "category": "Restaurant",
+        "city": "Jaipur",
+        "address": "03/02, Ganguly Road",
+        "phone": "08741752896",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Real Estate Associates 596",
+        "category": "Real Estate",
+        "city": "Jaipur",
+        "address": "H.No. 03\nDoctor Ganj",
+        "phone": "7647987111",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Classic Automobile Point 597",
+        "category": "Automobile",
+        "city": "Delhi",
+        "address": "53/71\nKarnik Chowk",
+        "phone": "09525097538",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Fitness Enterprises 598",
+        "category": "Fitness",
+        "city": "Jaipur",
+        "address": "12/48\nSaini Road",
+        "phone": "+911097435427",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Global Education Enterprises 599",
+        "category": "Education",
+        "city": "Hyderabad",
+        "address": "27\nHans Chowk",
+        "phone": "3455425639",
+        "source": "Sample Dataset"
+    },
+    {
+        "business_name": "Elite Retail Hub 600",
+        "category": "Retail",
+        "city": "Kochi",
+        "address": "H.No. 44\nKakar Street",
+        "phone": "02237106703",
+        "source": "Sample Dataset"
+    }
+]
